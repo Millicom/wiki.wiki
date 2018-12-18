@@ -1,8 +1,8 @@
-[APIs 2018](https://jira.tigo.com.hn/secure/RapidBoard.jspa?rapidView=245)
+The Roadmap is based on the board referenced below and the filter on TO DO column.
 
-Extract created based on the Filter Querylabels in (API-PY, API-BO, API-CO, API-GT, API-SV, API-HN) ORDER BY due DESC
+Board: [APIs 2018](https://jira.tigo.com.hn/secure/RapidBoard.jspa?rapidView=245)
 
-[APIs 2018 (Millicom - JIRA) - 12-18-2018.xlsx ](wiki/APIs 2018 (Millicom - JIRA) - 12-18-2018.xlsx)
+[APIs 2018 (Millicom - JIRA) - 12-18-2018.xlsx](https://github.com/Millicom/wiki/raw/master/APIs%202018%20(Millicom%20-%20JIRA)%20-%2012-18-2018.xlsx)
 
 | Use Case      | Jira Description | HN | PY | SV | CO | GT | BO |
 | ------------- |:----------------:| :-:| :-:| :-:| :-:| :-:| :-:| 
