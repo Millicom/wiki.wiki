@@ -17,12 +17,3 @@ Board: [APIs 2018](https://jira.tigo.com.hn/secure/RapidBoard.jspa?rapidView=245
 |   |[AMZ](https://github.com/Millicom/wiki/wiki/AMZ)|DPOA|DPOS|MAR|MTC|NGTVDIG|TBOT|TC|TSA|   |
 |---|---|----|----|---|---|-------|----|--|---|---|
 |Project key|18|35|13|2|38|1|2|27|2|**138**|
-
-
-| Use Case      | Jira Description | HN | PY | SV | CO | GT | BO |
-| ------------- |:----------------:| :-:| :-:| :-:| :-:| :-:| :-:| 
-| col 1 is      | right-aligned    |    |    |    |    |    |    |
-|col 1 is||||||||||||||
-|col 1 is||||||||||||||
-|col 1 is||||||||||||||
-
