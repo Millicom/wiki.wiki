@@ -18,3 +18,8 @@
 |HN - API Mobile Delete add-ons by msisdn|[AMZ-91](https://jira.tigo.com.hn/browse/AMZ-91)|API-HN|
 |HN - API Mobile Get add-ons by msisdn|[AMZ-95](https://jira.tigo.com.hn/browse/AMZ-95)|API-HN|
 |CO - API Mobile Get add-ons by msisdn|[AMZ-25](https://jira.tigo.com.hn/browse/AMZ-25)|API-CO|
+
+|Use Case     | Jira Description | HN | PY | SV | CO | GT | BO |
+|-------------|------------------|----|----|----|----|----|----| 
+|To be defined|Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
+
