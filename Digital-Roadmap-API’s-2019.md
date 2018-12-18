@@ -14,9 +14,9 @@ Board: [APIs 2018](https://jira.tigo.com.hn/secure/RapidBoard.jspa?rapidView=245
 | ------------- |--------|----------|------|---------------|
 |To Do - Column |128     |7         |3     |**138**|
 
-|AMZ|DPOA|DPOS|MAR|MTC|NGTVDIG|TBOT|TC|TSA|
-|---|----|----|---|---|-------|----|--|---|
-
+|   |AMZ|DPOA|DPOS|MAR|MTC|NGTVDIG|TBOT|TC|TSA|   |
+|---|---|----|----|---|---|-------|----|--|---|---|
+|Project key|18|35|13|2|38|1|2|27|2|**138**|
 
 
 | Use Case      | Jira Description | HN | PY | SV | CO | GT | BO |
