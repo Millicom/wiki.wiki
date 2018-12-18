@@ -21,7 +21,7 @@
 
 |Use Case     | Jira Description | HN | PY | SV | CO | GT | BO |
 |-------------|------------------|----|----|----|----|----|----| 
-|To be defined|Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
+|[Present-Offer](https://github.com/Millicom/wiki/wiki/Present-Offer)|Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
 |To be defined|API HOME Add Offering by ContractId and ProductId|   |   |    |   |    |    |
 |To be defined|API HOME Get Product by ContractId and ProductId|   |   |    |   |    |    |
 |To be defined|API HOME Delete Offering by contractId and productId|   |   |    |   |    |    |
