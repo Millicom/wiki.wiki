@@ -3,3 +3,72 @@
 | Jira Description | HN | PY | SV | CO | GT | BO |
 |------------------|----|----|----|----|----|----| 
 |Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
+
+### Request
+Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
+  
+***This API is currently under design phase. The exact recipe-id and parameters are subject to change.***
+  
+POST /api/eligibilities/eligibility-options
+
+`   {
+  "data":{
+    "attributes":
+    {
+      "recipe-id":"subscription-type-change",
+      "parameters":
+      {
+        "msisdn":"358425339972"
+      }
+    },
+    "type":"eligibility-options"
+  }
+}
+`
+
+### Response
+`
+{
+  "data": {
+    "type": "eligibility-options",
+    "attributes": {
+      "options-content": [{
+        "characteristics": {
+          "subscription-name": "Postpaid SUPERB Plan",
+          "subscription-type-change-info": "downgrade, additional costs might occur."
+        },
+        "product-offering-id": "superb-sub-po"
+      }, {
+        "characteristics": {
+          "subscription-name": "Postpaid BASIC Plan",
+          "subscription-type-change-info": "downgrade, additional costs might occur."
+        },
+        "product-offering-id": "basic-sub-po"
+      }, {
+        "characteristics": {
+          "subscription-name": "Prepaid TALK Plan",
+          "subscription-type-change-info": "upgrade, additional costs might occur."
+        },
+        "product-offering-id": "talk-sub-po"
+      }, {
+        "characteristics": {
+          "subscription-name": "Music Steaming + ZennHajzer",
+          "subscription-type-change-info": "upgrade, additional costs might occur."
+        },
+        "product-offering-id": "music-bundle-po"
+      }, {
+        "characteristics": {
+          "subscription-name": "Prepaid SURF Plan",
+          "subscription-type-change-info": "upgrade, additional costs might occur."
+        },
+        "product-offering-id": "surf-sub-po"
+      }],
+      "parameters": {
+        "msisdn": "0123006349"
+      },
+      "recipe-id": "subscription-type-change"
+    },
+    "meta": {}
+  }
+}
+`
