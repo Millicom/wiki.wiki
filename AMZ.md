@@ -1,5 +1,5 @@
-|**Summary**|**Issue key**|**Labels**|
-|-----------|-------------|----------|
+|Summary|Issue key|Labels|
+|-------|---------|------|
 |PY - Home Get add-ons offers|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|API-PY|
 |CO - Home Get add-ons offers|[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|API-CO|
 |HN - Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|API-HN|
