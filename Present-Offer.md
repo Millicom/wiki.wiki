@@ -17,6 +17,7 @@ This API allows to:
 * request a specific productOffering eligibility
 * look for productOffering eligibles (ot not) from a product category
 * look for productOffering eligibles (or not) from a productspec description.
+
 Because the API allows describing product from the inventory, it is also possible to use it to retrieve productOffering available to complete existing product.
 In the request, the following attributes could/must be filled:
 * productOffering, or productSpec, or productCategory will be indicated (at least one is mandatory),
@@ -24,10 +25,11 @@ In the request, the following attributes could/must be filled:
 * place,(where the customer wants his productOffering)
 * channel, (sale channel of the current interaction where to make the qulification)
 * expected activation date,
-will be described.
+
 In the response, the API will provide qualification result but also:
 * Eligibility unavailability reason (if any)
 * Alternate product Offering proposal (if any)
+
 Product Offering Qualification API could be used:
 ...Before Shopping Cart or Product Order API
 ...After recommendation API to filtering result(s).
