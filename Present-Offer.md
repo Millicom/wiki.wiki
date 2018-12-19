@@ -18,7 +18,8 @@
 ## Implementation
 |Project|Comments|
 |-------|--------|
-|MICCO - R0|[Present-Offer-R0](https://extranet.qvantel.com/display/MS/.TigoUNE+Use+Case+-+Present+Offer+v1.0)
+|MICCO - R0|[Present-Offer-R0](https://extranet.qvantel.com/display/MS/.TigoUNE+Use+Case+-+Present+Offer+v1.0)||
+|MICCO - R0 - Detail Design|[Present-Offer-R0-Detail-Design](https://extranet.qvantel.com/display/MS/.R0-TigoCO-Present+Offer-Detailed+Design+v1.0)||
 |MICCO - R1|[Present-Offer-R1](https://extranet.qvantel.com/display/MS/.Present+Offer+-+R1+v1.0)||
 
 
