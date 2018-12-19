@@ -67,4 +67,62 @@ Product Offering Qualification API could be used:
 |Input Parameters| **Parameters** <br/> * "recipe-id" = "subscription-add-ons" (mandatory) <br/> * "subscription-id": "string" (mandatory) (ID of the Main Product) <br/> * "filter-product-category-id": "string" (optional) (Not necessary to use as the recipe itself selects add-ons) <br/> **Headers** <br/> * "X-Channel" = "CSR" or "WEB_Tigo_com_co" (mandatory)|
 |Output Parameters|* product-offering-id <br/> * product.characteristics|
 
+* Request
+```json
+{
+    "data": {
+        "attributes": {
+            "parameters": {
+            		"filter-product-category-id": "additional",
+                    "subscription-id": "9a8fe07a-8ad0-427f-9eb0-510636029809"
+            },
+            "recipe-id": "subscription-add-ons"
+        },
+        "type": "eligibility-options"
+    }
+}
 
+```
+
+* Response
+```json
+{
+    "data": {
+        "type": "eligibility-options",
+        "attributes": {
+            "available-options": [
+                {
+                    "characteristics": {
+                        "addon-status": "available"
+                    },
+                    "product-offering-id": "PO_Paquete_Avanzado"
+                },
+                {
+                    "characteristics": {
+                        "addon-status": "available"
+                    },
+                    "product-offering-id": "PO_Paquete_Intermedio"
+                },
+                {
+                    "characteristics": {
+                        "addon-status": "available"
+                    },
+                    "product-offering-id": "PO_Combo_Ultra"
+                },
+                {
+                    "characteristics": {
+                        "addon-status": "available"
+                    },
+                    "product-offering-id": "PO_Paquete_Basico"
+                }
+            ],
+            "parameters": {
+                "filter-product-category-id": "additional",
+                "subscription-id": "9a8fe07a-8ad0-427f-9eb0-510636029809"
+            },
+            "recipe-id": "subscription-add-ons"
+        },
+        "meta": {}
+    }
+}
+```
