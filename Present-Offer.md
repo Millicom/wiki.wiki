@@ -54,6 +54,10 @@ Product Offering Qualification API could be used:
 |MICCO|[MICCO-Product-Catalog](https://extranet.qvantel.com/display/MS/.MICCO+Product+Catalog+v1.0)|
 |MICBO|[MICBO-Product-Catalog](https://extranet.qvantel.com/display/MS/.PC+Design+v1.0)|
 
+|Postman Collection|
+|------------------|
+|[MICCO](https://extranet.qvantel.com/display/MS/.TigoCO-bssapi-json+requests+v1.0#id-.TigoCO-bssapi-jsonrequestsv1.0-1.4PresentOffer)|
+
 
 ### Request
 Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
