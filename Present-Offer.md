@@ -9,6 +9,12 @@
 * As a user I want to see my home add on products on my tigo web
 * As a user I want to see if I qualify to [amazon](https://github.com/Millicom/wiki/wiki/AMZ) prime add on
 
+## Open API
+### Product Offering Qualification API - [TMF679](https://projects.tmforum.org/wiki/download/attachments/90514891/TMF679_Product_Offering_Qualification_Management_API_REST_Specification_R17.5.0.pdf?api=v2)
+Product Offering Qualification API is one of Pre-Ordering Management API Family. Product Offering Qualification API goal is to provide Product Offering commercial eligibility.
+
+
+
 ## Data Modeling
 ### Actors
 1. Customer
