@@ -39,7 +39,7 @@ Product Offering Qualification API could be used:
 1. Customer
 2. BackOffice
 3. Client Application
-
+***
 ## Implementation
 |Project|Comments|
 |-------|--------|
