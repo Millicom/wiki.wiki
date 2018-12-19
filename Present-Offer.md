@@ -4,6 +4,11 @@
 |------------------|----|----|----|----|----|----| 
 |Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
 
+### Use Stories covered by this Use Case
+* As a user I want to see the product list on my tigo shop app
+* As a user I want to see my home add on products on my tigo web
+* As a user I want to see if I qualify to amazon prime add on
+
 ### Request
 Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
   
