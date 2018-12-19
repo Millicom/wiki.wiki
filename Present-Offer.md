@@ -24,6 +24,11 @@
 |MICBO - R1 - MASTER|[Present-Offer-R1-MASTER](https://extranet.qvantel.com/display/MS/MASTER+UC+Present+Offer)||
 |MICBO - R1|[Present-Offer-R1](https://extranet.qvantel.com/display/MS/.Present+Offer+-+Use+Case+Specifications+v1.0)||
 
+|   |Product Catalog|
+|---|---------------|
+|MICCO|[MICCO-Product-Catalog](https://extranet.qvantel.com/display/MS/.MICCO+Product+Catalog+v1.0)|
+|MICBO|[MICBO-Product-Catalog](https://extranet.qvantel.com/display/MS/.PC+Design+v1.0)|
+
 
 ### Request
 Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
