@@ -11,9 +11,27 @@
 
 ## Open API
 ### Product Offering Qualification API - [TMF679](https://projects.tmforum.org/wiki/download/attachments/90514891/TMF679_Product_Offering_Qualification_Management_API_REST_Specification_R17.5.0.pdf?api=v2)
-Product Offering Qualification API is one of Pre-Ordering Management API Family. Product Offering Qualification API goal is to provide Product Offering commercial eligibility.
+Product Offering Qualification API is one of Pre-Ordering Management API Family. Product Offering
+Qualification API goal is to provide Product Offering commercial eligibility. This API allows to
+* request a specific productOffering eligibility
+* look for productOffering eligibles (ot not) from a product category
+* look for productOffering eligibles (or not) from a productspec description.
+Because the API allows describing product from the inventory, it is also possible to use it to retrieve
+productOffering available to complete existing product.
+In the request, the following attributes could/must be filled:
+* productOffering, or productSpec, or productCategory will be indicated (at least one is mandatory),
+* relatedParty, for which the qualification must be done
+* place,(where the customer wants his productOffering)
+* channel, (sale channel of the current interaction where to make the qulification)
+* expected activation date,
+will be described.
 
-
+In the response, the API will provide qualification result but also:
+* Eligibility unavailability reason (if any)
+* Alternate productOffering proposal (if any)
+ProductOfferingQualification API could be used…
+…. Before Shopping Cart or ProductOrder API
+… After recommendation API to filtering result(s).
 
 ## Data Modeling
 ### Actors
