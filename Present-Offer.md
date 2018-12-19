@@ -68,6 +68,10 @@ Product Offering Qualification API could be used:
 |Output Parameters|* product-offering-id <br/> * product.characteristics|
 
 * Request
+|URL|/api/eligibilities/eligibility-options|   |
+|---|--------------------------------------|---|
+|Headers|Content-Type|application/vnd.api+json|
+|       |X-Channel|CSR|
 ```json
 {
     "data": {
