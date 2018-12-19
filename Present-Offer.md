@@ -59,10 +59,10 @@ Product Offering Qualification API could be used:
 Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
   
 ***This API is currently under design phase. The exact recipe-id and parameters are subject to change.***
-  
+```json  
 POST /api/eligibilities/eligibility-options
 
-`   {
+{
   "data":{
     "attributes":
     {
@@ -75,10 +75,10 @@ POST /api/eligibilities/eligibility-options
     "type":"eligibility-options"
   }
 }
-`
+```
 
 ### Response
-`
+```json
 {
   "data": {
     "type": "eligibility-options",
@@ -122,4 +122,4 @@ POST /api/eligibilities/eligibility-options
     "meta": {}
   }
 }
-`
+```
