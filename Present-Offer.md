@@ -16,6 +16,10 @@
 3. Client Application
 
 ## Implementation
+|Project|Comments|
+|-------|--------|
+|MICCO - R1|[Present-Offer-R1](https://extranet.qvantel.com/display/MS/.Present+Offer+-+R1+v1.0)||
+
 
 ### Request
 Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
