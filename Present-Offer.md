@@ -1,8 +1,8 @@
 ## Digital Roadmap API’s 2019
 
-| Jira Description | HN | PY | SV | CO | GT | BO |
-|------------------|----|----|----|----|----|----| 
-|Home Get add-ons offers|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
+| Jira Description | Project| HN | PY | SV | CO | GT | BO |
+|------------------|--------|----|----|----|----|----|----| 
+|Home Get add-ons offers|[AMZ](https://github.com/Millicom/wiki/wiki/AMZ)|[AMZ-64](https://jira.tigo.com.hn/browse/AMZ-64)|[AMZ-62](https://jira.tigo.com.hn/browse/AMZ-62)|    |[AMZ-61](https://jira.tigo.com.hn/browse/AMZ-61)|    |    |
 
 ### Use Stories covered by this Use Case
 * As a user I want to see the product list on my tigo shop app
