@@ -9,6 +9,11 @@
 * As a user I want to see my home add on products on my tigo web
 * As a user I want to see if I qualify to [amazon](https://github.com/Millicom/wiki/wiki/AMZ) prime add on
 
+### Actors
+1. Customer
+2. BackOffice
+3. Client Application
+
 ### Request
 Retrieve all the available offers based on MSISDN. # MSISDN number = 358425339972
   
