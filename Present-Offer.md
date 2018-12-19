@@ -64,5 +64,7 @@ Product Offering Qualification API could be used:
 |URL|/api/eligibilities/eligibility-options|
 |---|--------------------------------------|
 |Method|POST|
-|Input Parameters| **Parameters** <br/> * recipe-id = "subscription-add-ons" (mandatory) <br/> * "subscription-id": "string" (mandatory) (ID of the Main Product) <br/> * "filter-product-category-id": "string" (optional) (Not necessary to use as the recipe itself selects add-ons) <br/> **Headers** <br/> * "X-Channel" = "CSR" or "WEB_Tigo_com_co" (mandatory)|
+|Input Parameters| **Parameters** <br/> * "recipe-id" = "subscription-add-ons" (mandatory) <br/> * "subscription-id": "string" (mandatory) (ID of the Main Product) <br/> * "filter-product-category-id": "string" (optional) (Not necessary to use as the recipe itself selects add-ons) <br/> **Headers** <br/> * "X-Channel" = "CSR" or "WEB_Tigo_com_co" (mandatory)|
 |Output Parameters|* product-offering-id <br/> * product.characteristics|
+
+
