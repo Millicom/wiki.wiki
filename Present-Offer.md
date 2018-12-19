@@ -31,8 +31,8 @@ In the response, the API will provide qualification result but also:
 * Alternate product Offering proposal (if any)
 
 Product Offering Qualification API could be used:
-...Before Shopping Cart or Product Order API
-...After recommendation API to filtering result(s).
+* ...Before Shopping Cart or Product Order API
+* ...After recommendation API to filtering result(s).
 
 ## Data Modeling
 ### Actors
